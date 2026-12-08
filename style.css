@@ -29,9 +29,9 @@ body.menu-open .burger span:nth-child(3){transform:translateY(-8px) rotate(-45de
 .hero-copy{animation:d1hero .55s ease both}
 .hero-copy p.lede{font-size:1.2rem;max-width:52ch}
 .hero-img{animation:d1hero .55s ease .08s both}
-@keyframes d1hero{from{opacity:.01;transform:translateY(22px)}to{opacity:1;transform:none}}
-@keyframes d1row{from{opacity:.01;transform:translateX(-26px)}to{opacity:1;transform:none}}
-@keyframes d1kit{from{opacity:.01;transform:translateY(14px)}to{opacity:1;transform:none}}
+@keyframes d1hero{from{transform:translateY(22px)}to{transform:none}}
+@keyframes d1row{from{transform:translateX(-26px)}to{transform:none}}
+@keyframes d1kit{from{transform:translateY(14px)}to{transform:none}}
 .hero-img img{width:100%;aspect-ratio:4/3;object-fit:cover}
 .hero-sports{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:22px;font-weight:700;color:var(--deep)}
 .band{background:var(--mist);padding:68px 0}
